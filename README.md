@@ -24,7 +24,7 @@ devbox shell
 task --list                       # everything below and more
 task test                         # stacks, module validation and tests, script syntax; changes nothing
 task lint                         # quality gate: tflint, Trivy (misconfiguration, secrets), yamllint; Docker only
-task e2e                          # what CI deploys: Floci up, deploy, check, destroy, release (CLOUD=azure; KEEP=true keeps the lab; customer2 has no destroy workflow: CUSTOMER=customer2 KEEP=true)
+task e2e                          # what CI deploys: Floci up, deploy, check, destroy, release (CLOUD=azure, CUSTOMER=customer2; KEEP=true keeps the lab)
 task tools:shell                  # a shell with Atmos, OpenTofu, kubectl, Kubemarine...
 task image:release                # the linux/amd64 tools image, as CI builds it (qcm-tools:local)
 task docs:diagrams                # regenerate docs/diagrams (manual; docs:diagrams:check compares)

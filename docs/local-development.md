@@ -114,7 +114,7 @@ task lab:up                                   # Floci AWS + tools container; CLO
 task lab:deploy                               # DEPLOY workflow (deploy-staging) of CUSTOMER/CLOUD
 task lab:check                                # pods and Helm releases of STACK
 task lab:destroy                              # DESTROY workflow (destroy-staging; destroy-infra when the state has no cluster)
-task e2e CUSTOMER=customer2 KEEP=true         # all of the above, what CI runs per matrix entry; without KEEP=true the
+task e2e CUSTOMER=customer2                   # all of the above, what CI runs per matrix entry; without KEEP=true the
                                               # lab it leased is released at the end (a failed run keeps it for diagnostics)
 task lab:stop                                 # stop Floci; data and resources are kept
 task run -- atmos describe stacks             # any command in the tools container
